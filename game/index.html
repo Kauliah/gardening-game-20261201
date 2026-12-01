@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a cozy gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2f5d23; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game {
+    display: block;
+    width: min(1280px, 100vw);
+    height: min(800px, 100vh);
+    aspect-ratio: 1280 / 800;
+    background: #cfe8b8;
+    cursor: pointer;
+  }
+  noscript p { color: #fff8d0; font: 16px sans-serif; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Sunpatch Garden — a gardening game. Till beds, plant seeds, water them, harvest at the festival."></canvas>
+<noscript><p>Sunpatch Garden needs JavaScript to grow.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
